@@ -72,6 +72,7 @@ Skills (`SKILL.md` folders) that teach a coding agent a video tool.
 
 ## Guides
 
+- [Film a code diff to interface demo](https://launchry.dev/guides/film-a-code-diff-to-interface-demo) - Shows how to record before-and-after shots at a fixed viewport, using a CSS grid example where one column rule changes.
 - [HyperFrames determinism](https://hyperframes.heygen.com/concepts/determinism) - States that a composition yields identical video on every render because each frame is computed from its frame number, not real time.
 - [HyperFrames vs Remotion](https://hyperframes.heygen.com/guides/hyperframes-vs-remotion) - Compares two tools that render web pages to video frame by frame, and says "Remotion asks for a React component. HyperFrames asks for an HTML file."
 - [Remotion Agent Skills](https://www.remotion.dev/docs/ai/skills) - Names Claude Code, Codex, Kimi Code and Cursor as compatible agents and lists three ways to install the skills.
