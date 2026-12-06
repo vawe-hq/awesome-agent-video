@@ -48,6 +48,7 @@ Code in, video file out.
 
 Send a request, get a file back. Rendering runs on the vendor's servers.
 
+- [Giky API](https://gikyapi.com/) - Creates video clips from text or reference images using model-specific inputs. Its quickstart documents submitting a task and polling for the result.
 - [JSON2Video](https://www.json2video.com) - Videos are described in a JSON schema and sent to a REST API, and its FAQ says renders run on its cloud infrastructure.
 - [Shotstack](https://www.shotstack.io) - A cloud video editing API with a white-label editor you can embed in your own app.
 
